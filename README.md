@@ -20,10 +20,7 @@ To use the blocker:
 3.  **Launch the app** and grant the mandatory **Accessibility Service** permission via the Settings button.
 4.  Use the **switches** in the main screen to enable or disable blocking for each platform.
 
-## Contributing
+## Useful informations
 
-If you find a bug or have a suggestion for improvement, please open an issue or submit a pull request.
-
-## License
-
-MIT License
+The code itself works nicely. But if you notice it stopped working it's probably because you're on a device like Xiaomi that always blocks apps that are using accessibility rights, so you're forced to always re activate it. 
+It's kinda annoying but i can't do anything about that :( 

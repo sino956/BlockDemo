@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">BlockDemo</string>
+    <string name="service_description">Blocage de vidéos courtes</string>
+</resources>

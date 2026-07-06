@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F4F6F9">
+
+    <LinearLayout
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="24dp"
+    android:gravity="center_horizontal">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Blockdemo"
+        android:textSize="28sp"
+        android:textColor="#ad2a2e"
+        android:textStyle="bold|italic"
+        android:layout_marginBottom="8dp" />
+
+        <Button
+            android:id="@+id/btnAccessibility"
+            android:layout_width="match_parent"
+            android:layout_height="60dp"
+            android:text="Accessibility settings
+"
+            android:textAllCaps="false"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:backgroundTint="#ad2a2e"
+            android:textColor="#FFFFFF"
+            app:cornerRadius="16dp"
+            android:layout_marginBottom="32dp" />
+
+        <androidx.cardview.widget.CardView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            app:cardCornerRadius="16dp"
+            app:cardElevation="4dp"
+            app:cardBackgroundColor="#FFFFFF">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="16dp">
+
+                <Switch
+                    android:id="@+id/switchYoutube"
+                    android:layout_width="match_parent"
+                    android:layout_height="56dp"
+                    android:text="Block Shorts"
+                    android:textSize="16sp"
+                    android:textColor="#212529" />
+
+                <View
+                    android:layout_width="match_parent"
+                    android:layout_height="1dp"
+                    android:background="#E9ECEF"
+                    android:layout_marginVertical="8dp"/>
+
+                <Switch
+                    android:id="@+id/switchInstagram"
+                    android:layout_width="match_parent"
+                    android:layout_height="56dp"
+                    android:text="Block Reels"
+                    android:textSize="16sp"
+                    android:textColor="#212529" />
+
+
+            </LinearLayout>
+        </androidx.cardview.widget.CardView>
+        <ImageView
+            android:id="@+id/btnInfo"
+            android:layout_width="64dp"
+            android:layout_height="64dp"
+            android:layout_gravity="right"
+            android:layout_marginTop="32dp"
+            android:layout_marginBottom="16dp"
+            android:src="@drawable/mignon"
+            android:background="?attr/selectableItemBackgroundBorderless"
+            android:clickable="true" />
+    </LinearLayout>
+</ScrollView>
